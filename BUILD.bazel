@@ -93,6 +93,7 @@ py_binary(
     precompile = "disabled",
     data = [
         "@python//:python_interpreter",
+        "@python//:python_runtime_files",
         "pyproject.toml",
         "requirements_build_extras.txt",
     ],
@@ -113,6 +114,7 @@ py_binary(
     precompile = "disabled",
     data = [
         "@python//:python_interpreter_linux",
+        "@python//:python_runtime_files_linux",
         "pyproject.toml",
         "requirements_build_extras.txt",
     ],
